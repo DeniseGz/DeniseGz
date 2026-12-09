@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="44" viewBox="0 0 560 44">
+  <defs>
+    <linearGradient id="liquid-chrome" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="14%" stop-color="#94a3b8" />
+      <stop offset="28%" stop-color="#f8fafc" />
+      <stop offset="42%" stop-color="#334155" />
+      <stop offset="56%" stop-color="#e2e8f0" />
+      <stop offset="72%" stop-color="#ffffff" />
+      <stop offset="86%" stop-color="#475569" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </linearGradient>
+    <linearGradient id="top-glare" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.85" />
+      <stop offset="49%" stop-color="#ffffff" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#0f172a" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.1" />
+    </linearGradient>
+    <filter id="text-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="1" stdDeviation="0.8" flood-color="#ffffff" flood-opacity="0.9" />
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="558" height="42" rx="8" fill="url(#liquid-chrome)" stroke="#64748b" stroke-width="1.5" />
+  <rect x="2" y="2" width="556" height="40" rx="7" fill="url(#top-glare)" />
+  <rect x="3" y="3" width="554" height="38" rx="6" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1" />
+
+  <text x="280" y="27" font-family="&#39;JetBrains Mono&#39;, &#39;Fira Code&#39;, Consolas, &#39;Courier New&#39;, monospace" font-size="13.5" font-weight="700" letter-spacing="1.5" fill="#0f172a" filter="url(#text-shadow)" text-anchor="middle">
+    ✦ PRECISION IN CODE · CLARITY IN DATA ✦
+  </text>
+</svg>
