@@ -61,6 +61,6 @@
 
 <p align="center">
   <img src="https://i.pinimg.com/originals/4f/ab/15/4fab156635f10bd92564cd5315afa945.gif" width="40px">
- <img src="[https://img.shields.io/badge/%20Precision_in_code._Clarity_in_data._-e9d5ff?style=for-the-badge&labelColor=e9d5ff&color=e9d5ff&logoColor=white](https://img.shields.io/badge/%20Precision_in_code._Clarity_in_data._-e9d5ff?style=for-the-badge&labelColor=e9d5ff&color=e9d5ff&logoColor=white)" alt="Quote">
+ <img src="<img src="./chrome-badge.svg" alt="Precision in code · Clarity in data" />" 
   <img src="https://i.pinimg.com/originals/4f/ab/15/4fab156635f10bd92564cd5315afa945.gif" width="40px">
 </p>
