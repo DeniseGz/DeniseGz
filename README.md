@@ -61,6 +61,6 @@
 
 <p align="center">
   <img src="https://i.pinimg.com/originals/4f/ab/15/4fab156635f10bd92564cd5315afa945.gif" width="40px">
- <img src="<img src="./chrome-badge.svg (1)" alt="Precision in code · Clarity in data" />"
+ <img src="<img src="./gemini-svg (1).svg" alt="Precision in code · Clarity in data" />"
   <img src="https://i.pinimg.com/originals/4f/ab/15/4fab156635f10bd92564cd5315afa945.gif" width="40px">
 </p>
